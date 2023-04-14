@@ -7,3 +7,8 @@
 |채팅방 참여중인 유저|유저 리스트 배열|`username`과 `cert(owner/admin/participant)` 그 외 차단 상태 같은 정보 필요|
 
 소켓/api 어떻게 사용하실지 몰라서 일단 필요한 데이터 적었습니다!
+
+
+- createChatRoomResult roomId 추가 요청
+- 참여중인 방 입장 시 updateChatRoom 요청
+- 채팅방 생성 후 참여중인 방 입장시 본인 채팅이 안보이는 현상
