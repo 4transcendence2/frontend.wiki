@@ -11,4 +11,4 @@
 
 - createChatRoomResult roomId 추가 요청
 - 참여중인 방 입장 시 updateChatRoom 요청
-- 채팅방 생성 후 참여중인 방 입장시 본인 채팅이 안보이는 현상
+- 채팅방 생성 후 생성된 방 입장시 본인 채팅이 안보이는 현상
